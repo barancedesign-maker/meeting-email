@@ -1,8 +1,8 @@
 import os
 
 JOKE = (
-    "We spent an hour in a meeting to decide what to put in an email, "
-    "then scheduled a follow-up meeting to approve the email."
+    "Fourteen people, one hour, zero decisions \u2014 but great news: "
+    "we've scheduled a follow-up meeting to decide what the email should say."
 )
 
 
